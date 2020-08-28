@@ -168,3 +168,9 @@ _Note: server is not applicable here since that's in a different repo, I've also
 | [walletpassphrase](https://bitcoincore.org/en/doc/0.19.0/rpc/wallet/walletpassphrase/)                         | x      |             |       |
 | [walletpassphrasechange](https://bitcoincore.org/en/doc/0.19.0/rpc/wallet/walletpassphrasechange/)             | x      |             |       |
 | [walletprocesspsbt](https://bitcoincore.org/en/doc/0.19.0/rpc/wallet/walletprocesspsbt/)                       |        |       [#1573](https://github.com/btcsuite/btcd/issue/1573)      | [#1596](https://github.com/btcsuite/btcd/pull/1596)      |
+
+# zmq
+_Note: server is not applicable here since btcd does not implement zmq
+| Method                                                                                  | Client | PR (Client) | Issue |
+|-----------------------------------------------------------------------------------------|--------|-------------|-------|
+| [getzmqnotifications](https://bitcoincore.org/en/doc/0.19.0/rpc/zmq/getzmqnotifications/)                    |        |     [#1587](https://github.com/btcsuite/btcd/pull/1587)       |       |
