@@ -18,7 +18,7 @@ X marks a feature is complete.
 | [getblockheader](https://bitcoincore.org/en/doc/0.19.0/rpc/blockchain/getblockheader/)               | x      | x      |             |             |       |
 | [getblockstats](https://bitcoincore.org/en/doc/0.19.0/rpc/blockchain/getblockstats/)                 |        |      x  |        |             |       |
 | [getchaintips](https://bitcoincore.org/en/doc/0.19.0/rpc/blockchain/getchaintips/)                   |        | x      |             |             |       |
-| [getchaintxstats](https://bitcoincore.org/en/doc/0.19.0/rpc/blockchain/getchaintxstats/)             |        |        |             |             |       |
+| [getchaintxstats](https://bitcoincore.org/en/doc/0.19.0/rpc/blockchain/getchaintxstats/)             |   x     |        |             |             |       |
 | [getdifficulty](https://bitcoincore.org/en/doc/0.19.0/rpc/blockchain/getdifficulty/)                 | x      | x      |             |             |       |
 | [getmempoolancestors](https://bitcoincore.org/en/doc/0.19.0/rpc/blockchain/getmempoolancestors/)     |        |        |             |             |       |
 | [getmempooldescendants](https://bitcoincore.org/en/doc/0.19.0/rpc/blockchain/getmempooldescendants/) |        |        |             |             |       |
@@ -87,7 +87,7 @@ X marks a feature is complete.
 | [decoderawtransaction](https://bitcoincore.org/en/doc/0.19.0/rpc/rawtransactions/decoderawtransaction/)           | x      | x      |             |             |       |
 | [decodescript](https://bitcoincore.org/en/doc/0.19.0/rpc/rawtransactions/decodescript/)                           | x      | x      |             |             |       |
 | [finalizepsbt](https://bitcoincore.org/en/doc/0.19.0/rpc/rawtransactions/finalizepsbt/)                           |        |        |             |             |       |
-| [fundrawtransaction](https://bitcoincore.org/en/doc/0.19.0/rpc/rawtransactions/fundrawtransaction/)               |        |        |             |             |       |
+| [fundrawtransaction](https://bitcoincore.org/en/doc/0.19.0/rpc/rawtransactions/fundrawtransaction/)               |   x     |        |             |             |       |
 | [getrawtransaction](https://bitcoincore.org/en/doc/0.19.0/rpc/rawtransactions/getrawtransaction/)                 | x      | x      |             |             |       |
 | [joinpsbts](https://bitcoincore.org/en/doc/0.19.0/rpc/rawtransactions/joinpsbts/)                                 |        |        |             |             |       |
 | [sendrawtransaction](https://bitcoincore.org/en/doc/0.19.0/rpc/rawtransactions/sendrawtransaction/)               |        | x      |             |             |       |
@@ -125,7 +125,7 @@ _Note: server is not applicable here since that's in a different repo, I've also
 | [getaddressesbylabel](https://bitcoincore.org/en/doc/0.19.0/rpc/wallet/getaddressesbylabel/)                   |        |             |       |
 | [getaddressinfo](https://bitcoincore.org/en/doc/0.19.0/rpc/wallet/getaddressinfo/)                             |        |             |       |
 | [getbalance](https://bitcoincore.org/en/doc/0.19.0/rpc/wallet/getbalance/)                                     | x      |             |       |
-| [getbalances](https://bitcoincore.org/en/doc/0.19.0/rpc/wallet/getbalances/)                                   |        |             |       |
+| [getbalances](https://bitcoincore.org/en/doc/0.19.0/rpc/wallet/getbalances/)                                   |  x      |             |       |
 | [getnewaddress](https://bitcoincore.org/en/doc/0.19.0/rpc/wallet/getnewaddress/)                               | x      |             |       |
 | [getrawchangeaddress](https://bitcoincore.org/en/doc/0.19.0/rpc/wallet/getrawchangeaddress/)                   | x      |             |       |
 | [getreceivedbyaddress](https://bitcoincore.org/en/doc/0.19.0/rpc/wallet/getreceivedbyaddress/)                 | x      |             |       |
