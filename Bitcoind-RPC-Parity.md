@@ -22,8 +22,8 @@ X marks a feature is complete.
 | [getdifficulty](https://bitcoincore.org/en/doc/0.19.0/rpc/blockchain/getdifficulty/)                 | x      | x      |             |             |       |
 | [getmempoolancestors](https://bitcoincore.org/en/doc/0.19.0/rpc/blockchain/getmempoolancestors/)     |        |        |             |             |       |
 | [getmempooldescendants](https://bitcoincore.org/en/doc/0.19.0/rpc/blockchain/getmempooldescendants/) |        |        |             |             |       |
-| [getmempoolentry](https://bitcoincore.org/en/doc/0.19.0/rpc/blockchain/getmempoolentry/)             |        | x      |             |             | #1522 |
-| [getmempoolinfo](https://bitcoincore.org/en/doc/0.19.0/rpc/blockchain/getmempoolinfo/)     | x      | x      |             | #1586            |       |
+| [getmempoolentry](https://bitcoincore.org/en/doc/0.19.0/rpc/blockchain/getmempoolentry/)             |        | x      |             |             | [#1522](https://github.com/btcsuite/btcd/issues/1522) |
+| [getmempoolinfo](https://bitcoincore.org/en/doc/0.19.0/rpc/blockchain/getmempoolinfo/)     | x      | x      |             | [#1586](https://github.com/btcsuite/btcd/issues/1586)            |       |
 | [getrawmempool](https://bitcoincore.org/en/doc/0.19.0/rpc/blockchain/getrawmempool/)       | x      | x      |             |             |       |
 | [gettxout](https://bitcoincore.org/en/doc/0.19.0/rpc/blockchain/gettxout/)                 | x      | x      |             |             |       |
 | [gettxoutproof](https://bitcoincore.org/en/doc/0.19.0/rpc/blockchain/gettxoutproof/)       |        |        |             |             |       |
@@ -66,7 +66,7 @@ X marks a feature is complete.
 | [getconnectioncount](https://bitcoincore.org/en/doc/0.19.0/rpc/network/getconnectioncount/) | x      | x      |             |                                                              |       |
 | [getnettotals](https://bitcoincore.org/en/doc/0.19.0/rpc/network/getnettotals/)             | x      | x      |             |                                                              |       |
 | [getnetworkinfo](https://bitcoincore.org/en/doc/0.19.0/rpc/network/getnetworkinfo/)         | x      | x      |             |                                                              |       |
-| [getnodeaddresses](https://bitcoincore.org/en/doc/0.19.0/rpc/network/getnodeaddresses/)     |        |        |             |                                                              |       |
+| [getnodeaddresses](https://bitcoincore.org/en/doc/0.19.0/rpc/network/getnodeaddresses/)     |        |        |      [#1590](https://github.com/btcsuite/btcd/issues/1590)       |  [#1590](https://github.com/btcsuite/btcd/issues/1590)                                                            |       |
 | [getpeerinfo](https://bitcoincore.org/en/doc/0.19.0/rpc/network/getpeerinfo/)               | x      | x      |             |                                                              |       |
 | [listbanned](https://bitcoincore.org/en/doc/0.19.0/rpc/network/listbanned/)                 |        |        |             |                                                              |       |
 | [ping](https://bitcoincore.org/en/doc/0.19.0/rpc/network/ping/)                             | x      | x      |             |                                                              |       |
@@ -101,10 +101,10 @@ X marks a feature is complete.
 |---------------------------------------------------------------------------|--------|--------|-------------|-------------|-------|
 | [createmultisig](https://bitcoincore.org/en/doc/0.19.0/rpc/util/createmultisig/)                 |        |        |             |             |       |
 | [deriveaddresses](https://bitcoincore.org/en/doc/0.19.0/rpc/util/deriveaddresses/)               |        |        |             |             |       |
-| [estimatesmartfee](https://bitcoincore.org/en/doc/0.19.0/rpc/util/estimatesmartfee/)             |        |        | #1500       |             | #1146 |
-| [getdescriptorinfo](https://bitcoincore.org/en/doc/0.19.0/rpc/util/getdescriptorinfo/)           |        |        |             |             |       |
-| [signmessagewithprivkey](https://bitcoincore.org/en/doc/0.19.0/rpc/util/signmessagewithprivkey/) |        |        |             |             |       |
-| [validateaddress](https://bitcoincore.org/en/doc/0.19.0/rpc/util/validateaddress/)               | x      | x      |             |             |       |
+| [estimatesmartfee](https://bitcoincore.org/en/doc/0.19.0/rpc/util/estimatesmartfee/)             |        |   x     |        |             |  |
+| [getdescriptorinfo](https://bitcoincore.org/en/doc/0.19.0/rpc/util/getdescriptorinfo/)           |        |        |      [#1578](https://github.com/btcsuite/btcd/issues/1578)       |             |       |
+| [signmessagewithprivkey](https://bitcoincore.org/en/doc/0.19.0/rpc/util/signmessagewithprivkey/) |        |        |         [#1585](https://github.com/btcsuite/btcd/issues/1585)    |             |       |
+| [validateaddress](https://bitcoincore.org/en/doc/0.19.0/rpc/util/validateaddress/)               | x      | x      |             |    Not currently in parity (see [#1613](https://github.com/btcsuite/btcd/pull/1613))        |       |
 | [verifymessage](https://bitcoincore.org/en/doc/0.19.0/rpc/util/verifymessage/)                   | x      | x      |             |             |       |
 
 # Address
@@ -134,7 +134,7 @@ _Note: server is not applicable here since that's in a different repo, I've also
 | [getunconfirmedbalance](https://bitcoincore.org/en/doc/0.19.0/rpc/wallet/getunconfirmedbalance/)               | x      |             |       |
 | [getwalletinfo](https://bitcoincore.org/en/doc/0.19.0/rpc/wallet/getwalletinfo/)                               | x      |             |       |
 | [importaddress](https://bitcoincore.org/en/doc/0.19.0/rpc/wallet/importaddress/)                               |        |             |       |
-| [importmulti](https://bitcoincore.org/en/doc/0.19.0/rpc/wallet/importmulti/)                                   |        |             |       |
+| [importmulti](https://bitcoincore.org/en/doc/0.19.0/rpc/wallet/importmulti/)                                   |        |           [#1584](https://github.com/btcsuite/btcd/issues/1584)  |       |
 | [importprivkey](https://bitcoincore.org/en/doc/0.19.0/rpc/wallet/importprivkey/)                               | x      |             |       |
 | [importprunedfunds](https://bitcoincore.org/en/doc/0.19.0/rpc/wallet/importprunedfunds/)                       |        |             |       |
 | [importpubkey](https://bitcoincore.org/en/doc/0.19.0/rpc/wallet/importpubkey/)                                 |        |             |       |
@@ -163,8 +163,8 @@ _Note: server is not applicable here since that's in a different repo, I've also
 | [signmessage](https://bitcoincore.org/en/doc/0.19.0/rpc/wallet/signmessage/)                                   | x      |             |       |
 | [signrawtransactionwithwallet](https://bitcoincore.org/en/doc/0.19.0/rpc/wallet/signrawtransactionwithwallet/) |        |             |       |
 | [unloadwallet](https://bitcoincore.org/en/doc/0.19.0/rpc/wallet/unloadwallet/)                                 |        |             |       |
-| [walletcreatefundedpsbt](https://bitcoincore.org/en/doc/0.19.0/rpc/wallet/walletcreatefundedpsbt/)             |        |         [#1573](https://github.com/btcsuite/btcd/issue/1573)     |  [#1596]([https://github.com/btcsuite/btcd/pull/1596](https://github.com/btcsuite/btcd/pull/1596))     |
+| [walletcreatefundedpsbt](https://bitcoincore.org/en/doc/0.19.0/rpc/wallet/walletcreatefundedpsbt/)             |        |         [#1573](https://github.com/btcsuite/btcd/issue/1573)     |  [#1596](https://github.com/btcsuite/btcd/pull/1596)     |
 | [walletlock](https://bitcoincore.org/en/doc/0.19.0/rpc/wallet/walletlock/)                                     | x      |             |       |
 | [walletpassphrase](https://bitcoincore.org/en/doc/0.19.0/rpc/wallet/walletpassphrase/)                         | x      |             |       |
 | [walletpassphrasechange](https://bitcoincore.org/en/doc/0.19.0/rpc/wallet/walletpassphrasechange/)             | x      |             |       |
-| [walletprocesspsbt](https://bitcoincore.org/en/doc/0.19.0/rpc/wallet/walletprocesspsbt/)                       |        |       [#1573](https://github.com/btcsuite/btcd/issue/1573)      | [#1596]([https://github.com/btcsuite/btcd/pull/1596](https://github.com/btcsuite/btcd/pull/1596))      |
+| [walletprocesspsbt](https://bitcoincore.org/en/doc/0.19.0/rpc/wallet/walletprocesspsbt/)                       |        |       [#1573](https://github.com/btcsuite/btcd/issue/1573)      | [#1596](https://github.com/btcsuite/btcd/pull/1596)      |
