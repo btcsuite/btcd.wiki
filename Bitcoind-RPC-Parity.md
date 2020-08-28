@@ -22,7 +22,7 @@ X marks a feature is complete.
 | [getmempoolancestors](https://bitcoincore.org/en/doc/0.19.0/rpc/blockchain/getmempoolancestors/)     |        |        |             |             |       |
 | [getmempooldescendants](https://bitcoincore.org/en/doc/0.19.0/rpc/blockchain/getmempooldescendants/) |        |        |             |             |       |
 | [getmempoolentry](https://bitcoincore.org/en/doc/0.19.0/rpc/blockchain/getmempoolentry/)             |        | x      |             |             | #1522 |
-| [getmempoolinfo](https://bitcoincore.org/en/doc/0.19.0/rpc/blockchain/getmempoolinfo/)     | x      | x      |             |             |       |
+| [getmempoolinfo](https://bitcoincore.org/en/doc/0.19.0/rpc/blockchain/getmempoolinfo/)     | x      | x      |             | #1586            |       |
 | [getrawmempool](https://bitcoincore.org/en/doc/0.19.0/rpc/blockchain/getrawmempool/)       | x      | x      |             |             |       |
 | [gettxout](https://bitcoincore.org/en/doc/0.19.0/rpc/blockchain/gettxout/)                 | x      | x      |             |             |       |
 | [gettxoutproof](https://bitcoincore.org/en/doc/0.19.0/rpc/blockchain/gettxoutproof/)       |        |        |             |             |       |
