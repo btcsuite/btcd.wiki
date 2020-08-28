@@ -163,11 +163,11 @@ _Note: server is not applicable here since that's in a different repo, I've also
 | [signmessage](https://bitcoincore.org/en/doc/0.20.0/rpc/wallet/signmessage/)                                   | x      |             |       |
 | [signrawtransactionwithwallet](https://bitcoincore.org/en/doc/0.20.0/rpc/wallet/signrawtransactionwithwallet/) |        |             |       |
 | [unloadwallet](https://bitcoincore.org/en/doc/0.20.0/rpc/wallet/unloadwallet/)                                 |        |             |       |
-| [walletcreatefundedpsbt](https://bitcoincore.org/en/doc/0.20.0/rpc/wallet/walletcreatefundedpsbt/)             |        |         [#1573](https://github.com/btcsuite/btcd/issue/1573)     |  [#1596](https://github.com/btcsuite/btcd/pull/1596)     |
+| [walletcreatefundedpsbt](https://bitcoincore.org/en/doc/0.20.0/rpc/wallet/walletcreatefundedpsbt/)             |        |         [#1573](https://github.com/btcsuite/btcd/issues/1573)     |  [#1596](https://github.com/btcsuite/btcd/pull/1596)     |
 | [walletlock](https://bitcoincore.org/en/doc/0.20.0/rpc/wallet/walletlock/)                                     | x      |             |       |
 | [walletpassphrase](https://bitcoincore.org/en/doc/0.20.0/rpc/wallet/walletpassphrase/)                         | x      |             |       |
 | [walletpassphrasechange](https://bitcoincore.org/en/doc/0.20.0/rpc/wallet/walletpassphrasechange/)             | x      |             |       |
-| [walletprocesspsbt](https://bitcoincore.org/en/doc/0.20.0/rpc/wallet/walletprocesspsbt/)                       |        |       [#1573](https://github.com/btcsuite/btcd/issue/1573)      | [#1596](https://github.com/btcsuite/btcd/pull/1596)      |
+| [walletprocesspsbt](https://bitcoincore.org/en/doc/0.20.0/rpc/wallet/walletprocesspsbt/)                       |        |       [#1573](https://github.com/btcsuite/btcd/issues/1573)      | [#1596](https://github.com/btcsuite/btcd/pull/1596)      |
 
 # zmq
 _Note: server is not applicable here since btcd does not implement zmq
