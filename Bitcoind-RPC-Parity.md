@@ -62,7 +62,7 @@ X marks a feature is complete.
 | [addnode](https://bitcoincore.org/en/doc/0.20.0/rpc/network/addnode/)                       | x      | x      |             |                                                              |       |
 | [clearbanned](https://bitcoincore.org/en/doc/0.20.0/rpc/network/clearbanned/)               |        |        |             |                                                              |       |
 | [disconnectnode](https://bitcoincore.org/en/doc/0.20.0/rpc/network/disconnectnode/)         |        |        |             |                                                              |       |
-| [getaddednodeinfo](https://bitcoincore.org/en/doc/0.20.0/rpc/network/getaddednodeinfo/)     | x      | x      |             | This is implemented, but appears to have a bug fixed by #800 |       |
+| [getaddednodeinfo](https://bitcoincore.org/en/doc/0.20.0/rpc/network/getaddednodeinfo/)     | x      | x      |             | This is implemented, but appears to have a bug fixed by [#800](https://github.com/btcsuite/btcd/issues/800) |       |
 | [getconnectioncount](https://bitcoincore.org/en/doc/0.20.0/rpc/network/getconnectioncount/) | x      | x      |             |                                                              |       |
 | [getnettotals](https://bitcoincore.org/en/doc/0.20.0/rpc/network/getnettotals/)             | x      | x      |             |                                                              |       |
 | [getnetworkinfo](https://bitcoincore.org/en/doc/0.20.0/rpc/network/getnetworkinfo/)         | x      | x      |             |                                                              |       |
