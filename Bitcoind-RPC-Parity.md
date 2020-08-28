@@ -1,3 +1,4 @@
+
 Below is a comparison of [bitcoind](https://github.com/bitcoin/bitcoin) and btcd from rpc perspective. There has been much discussion on methods that should not be ported [here](https://github.com/btcsuite/btcd/issues/1546), but for the most part, parity is desirable - especially in the rpcclient. 
 
 _Note:_ A bunch of these probably are as simple as a command name change (e.g. account->label in wallet rpc's). These are included anyway
@@ -15,7 +16,7 @@ X marks a feature is complete.
 | [getblockfilter](https://bitcoincore.org/en/doc/0.19.0/rpc/blockchain/getblockfilter/)               |        |        |             |             |       |
 | [getblockhash](https://bitcoincore.org/en/doc/0.19.0/rpc/blockchain/getblockhash/)                   | x      | x      |             |             |       |
 | [getblockheader](https://bitcoincore.org/en/doc/0.19.0/rpc/blockchain/getblockheader/)               | x      | x      |             |             |       |
-| [getblockstats](https://bitcoincore.org/en/doc/0.19.0/rpc/blockchain/getblockstats/)                 |        |        | #1491       |             |       |
+| [getblockstats](https://bitcoincore.org/en/doc/0.19.0/rpc/blockchain/getblockstats/)                 |        |      x  |        |             |       |
 | [getchaintips](https://bitcoincore.org/en/doc/0.19.0/rpc/blockchain/getchaintips/)                   |        | x      |             |             |       |
 | [getchaintxstats](https://bitcoincore.org/en/doc/0.19.0/rpc/blockchain/getchaintxstats/)             |        |        |             |             |       |
 | [getdifficulty](https://bitcoincore.org/en/doc/0.19.0/rpc/blockchain/getdifficulty/)                 | x      | x      |             |             |       |
@@ -162,8 +163,8 @@ _Note: server is not applicable here since that's in a different repo, I've also
 | [signmessage](https://bitcoincore.org/en/doc/0.19.0/rpc/wallet/signmessage/)                                   | x      |             |       |
 | [signrawtransactionwithwallet](https://bitcoincore.org/en/doc/0.19.0/rpc/wallet/signrawtransactionwithwallet/) |        |             |       |
 | [unloadwallet](https://bitcoincore.org/en/doc/0.19.0/rpc/wallet/unloadwallet/)                                 |        |             |       |
-| [walletcreatefundedpsbt](https://bitcoincore.org/en/doc/0.19.0/rpc/wallet/walletcreatefundedpsbt/)             |        |             |       |
+| [walletcreatefundedpsbt](https://bitcoincore.org/en/doc/0.19.0/rpc/wallet/walletcreatefundedpsbt/)             |        |         [#1573](https://github.com/btcsuite/btcd/issue/1573)     |  [#1596]([https://github.com/btcsuite/btcd/pull/1596](https://github.com/btcsuite/btcd/pull/1596))     |
 | [walletlock](https://bitcoincore.org/en/doc/0.19.0/rpc/wallet/walletlock/)                                     | x      |             |       |
 | [walletpassphrase](https://bitcoincore.org/en/doc/0.19.0/rpc/wallet/walletpassphrase/)                         | x      |             |       |
 | [walletpassphrasechange](https://bitcoincore.org/en/doc/0.19.0/rpc/wallet/walletpassphrasechange/)             | x      |             |       |
-| [walletprocesspsbt](https://bitcoincore.org/en/doc/0.19.0/rpc/wallet/walletprocesspsbt/)                       |        |             |       |
+| [walletprocesspsbt](https://bitcoincore.org/en/doc/0.19.0/rpc/wallet/walletprocesspsbt/)                       |        |       [#1573](https://github.com/btcsuite/btcd/issue/1573)      | [#1596]([https://github.com/btcsuite/btcd/pull/1596](https://github.com/btcsuite/btcd/pull/1596))      |
