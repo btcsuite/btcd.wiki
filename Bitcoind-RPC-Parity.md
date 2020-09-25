@@ -104,7 +104,7 @@ X marks a feature is complete.
 | [estimatesmartfee](https://bitcoincore.org/en/doc/0.20.0/rpc/util/estimatesmartfee/)             |        |   x     |        |             |  |
 | [getdescriptorinfo](https://bitcoincore.org/en/doc/0.20.0/rpc/util/getdescriptorinfo/)           |        |        |      [#1578](https://github.com/btcsuite/btcd/issues/1578)       |             |       |
 | [signmessagewithprivkey](https://bitcoincore.org/en/doc/0.20.0/rpc/util/signmessagewithprivkey/) |        |        |         [#1585](https://github.com/btcsuite/btcd/issues/1585)    |             |       |
-| [validateaddress](https://bitcoincore.org/en/doc/0.20.0/rpc/util/validateaddress/)               | x      | x      |             |    Not currently in parity (see [#1613](https://github.com/btcsuite/btcd/pull/1613))        |       |
+| [validateaddress](https://bitcoincore.org/en/doc/0.20.0/rpc/util/validateaddress/)               | x      | x      |             |           |       |
 | [verifymessage](https://bitcoincore.org/en/doc/0.20.0/rpc/util/verifymessage/)                   | x      | x      |             |             |       |
 
 # Address
