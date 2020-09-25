@@ -11,12 +11,12 @@ X marks a feature is complete.
 |-------------------------------------------------------------------------------|--------|--------|-------------|-------------|-------|
 | [getbestblockhash](https://bitcoincore.org/en/doc/0.20.0/rpc/blockchain/getbestblockhash/)           | x      | x      |             |             |       |
 | [getblock](https://bitcoincore.org/en/doc/0.20.0/rpc/blockchain/getblock/)                           | x      | x      |             |             |       |
-| [getblockchaininfo](https://bitcoincore.org/en/doc/0.20.0/rpc/blockchain/getblockchaininfo/)         | x      | x      |             |            #1630 |       |
+| [getblockchaininfo](https://bitcoincore.org/en/doc/0.20.0/rpc/blockchain/getblockchaininfo/)         | x      | x      |             |            [#1630](https://github.com/btcsuite/btcd/issues/1630) |       |
 | [getblockcount](https://bitcoincore.org/en/doc/0.20.0/rpc/blockchain/getblockcount/)                 | x      | x      |             |             |       |
 | [getblockfilter](https://bitcoincore.org/en/doc/0.20.0/rpc/blockchain/getblockfilter/)               |        |        |             |             |       |
 | [getblockhash](https://bitcoincore.org/en/doc/0.20.0/rpc/blockchain/getblockhash/)                   | x      | x      |             |             |       |
 | [getblockheader](https://bitcoincore.org/en/doc/0.20.0/rpc/blockchain/getblockheader/)               | x      | x      |             |             |       |
-| [getblockstats](https://bitcoincore.org/en/doc/0.20.0/rpc/blockchain/getblockstats/)                 |        |      x  |        |            #1630 |       |
+| [getblockstats](https://bitcoincore.org/en/doc/0.20.0/rpc/blockchain/getblockstats/)                 |        |      x  |        |            [#1630](https://github.com/btcsuite/btcd/issues/1630)|       |
 | [getchaintips](https://bitcoincore.org/en/doc/0.20.0/rpc/blockchain/getchaintips/)                   |        | x      |             |             |       |
 | [getchaintxstats](https://bitcoincore.org/en/doc/0.20.0/rpc/blockchain/getchaintxstats/)             |   x     |        |             |             |       |
 | [getdifficulty](https://bitcoincore.org/en/doc/0.20.0/rpc/blockchain/getdifficulty/)                 | x      | x      |             |             |       |
@@ -126,13 +126,13 @@ _Note: server is not applicable here since that's in a different repo, I've also
 | [getaddressinfo](https://bitcoincore.org/en/doc/0.20.0/rpc/wallet/getaddressinfo/)                             |        |             |       |
 | [getbalance](https://bitcoincore.org/en/doc/0.20.0/rpc/wallet/getbalance/)                                     | x      |             |       |
 | [getbalances](https://bitcoincore.org/en/doc/0.20.0/rpc/wallet/getbalances/)                                   |  x      |             |       |
-| [getnewaddress](https://bitcoincore.org/en/doc/0.20.0/rpc/wallet/getnewaddress/)                               | x      |             |       |
+| [getnewaddress](https://bitcoincore.org/en/doc/0.20.0/rpc/wallet/getnewaddress/)                               | x      |             |  [#1567](https://github.com/btcsuite/btcd/pull/1567)     |
 | [getrawchangeaddress](https://bitcoincore.org/en/doc/0.20.0/rpc/wallet/getrawchangeaddress/)                   | x      |             |       |
 | [getreceivedbyaddress](https://bitcoincore.org/en/doc/0.20.0/rpc/wallet/getreceivedbyaddress/)                 | x      |             |       |
 | [getreceivedbylabel](https://bitcoincore.org/en/doc/0.20.0/rpc/wallet/getreceivedbylabel/)                     |        |             |       |
 | [gettransaction](https://bitcoincore.org/en/doc/0.20.0/rpc/wallet/gettransaction/)                             | x      |             |       |
 | [getunconfirmedbalance](https://bitcoincore.org/en/doc/0.20.0/rpc/wallet/getunconfirmedbalance/)               | x      |             |       |
-| [getwalletinfo](https://bitcoincore.org/en/doc/0.20.0/rpc/wallet/getwalletinfo/)                               | x      |             |       |
+| [getwalletinfo](https://bitcoincore.org/en/doc/0.20.0/rpc/wallet/getwalletinfo/)                               | x      |             |  [#1638](https://github.com/btcsuite/btcd/pull/1638)     |
 | [importaddress](https://bitcoincore.org/en/doc/0.20.0/rpc/wallet/importaddress/)                               |        |             |       |
 | [importmulti](https://bitcoincore.org/en/doc/0.20.0/rpc/wallet/importmulti/)                                   |        |           [#1584](https://github.com/btcsuite/btcd/issues/1584)  |       |
 | [importprivkey](https://bitcoincore.org/en/doc/0.20.0/rpc/wallet/importprivkey/)                               | x      |             |       |
