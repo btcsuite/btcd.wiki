@@ -123,7 +123,7 @@ _Note: server is not applicable here since that's in a different repo, I've also
 | [dumpwallet](https://bitcoincore.org/en/doc/0.20.0/rpc/wallet/dumpwallet/)                                     | x      |             |       |
 | [encryptwallet](https://bitcoincore.org/en/doc/0.20.0/rpc/wallet/encryptwallet/)                               | x      |             |       |
 | [getaddressesbylabel](https://bitcoincore.org/en/doc/0.20.0/rpc/wallet/getaddressesbylabel/)                   |        |             |       |
-| [getaddressinfo](https://bitcoincore.org/en/doc/0.20.0/rpc/wallet/getaddressinfo/)                             |        |             |       |
+| [getaddressinfo](https://bitcoincore.org/en/doc/0.20.0/rpc/wallet/getaddressinfo/)                             |  [x](https://github.com/btcsuite/btcd/pull/1633)     |             |       |
 | [getbalance](https://bitcoincore.org/en/doc/0.20.0/rpc/wallet/getbalance/)                                     | x      |             |       |
 | [getbalances](https://bitcoincore.org/en/doc/0.20.0/rpc/wallet/getbalances/)                                   |  x      |             |       |
 | [getnewaddress](https://bitcoincore.org/en/doc/0.20.0/rpc/wallet/getnewaddress/)                               | x      |             |  [#1567](https://github.com/btcsuite/btcd/pull/1567)     |
