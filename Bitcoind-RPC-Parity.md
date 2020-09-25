@@ -48,7 +48,7 @@ X marks a feature is complete.
 # Mining
 | Method                                                                    | Server | Client | PR (Client) | PR (Server) | Issue |
 |---------------------------------------------------------------------------|--------|--------|-------------|-------------|-------|
-| [getblocktemplate](https://bitcoincore.org/en/doc/0.20.0/rpc/mining/getblocktemplate/)           | x      | x      |             |             |       |
+| [getblocktemplate](https://bitcoincore.org/en/doc/0.20.0/rpc/mining/getblocktemplate/)           | [x](https://github.com/btcsuite/btcd/pull/1629)      | x      |             |             |       |
 | [getmininginfo](https://bitcoincore.org/en/doc/0.20.0/rpc/mining/getmininginfo/)                 | x      | x      |             |             |       |
 | [getnetworkhashps](https://bitcoincore.org/en/doc/0.20.0/rpc/mining/getnetworkhashps/)           | x      | x      |             |             |       |
 | [prioritisetransaction](https://bitcoincore.org/en/doc/0.20.0/rpc/mining/prioritisetransaction/) |        |        |             |             |       |
@@ -100,7 +100,7 @@ X marks a feature is complete.
 | Method                                                                    | Server | Client | PR (Client) | PR (Server) | Issue |
 |---------------------------------------------------------------------------|--------|--------|-------------|-------------|-------|
 | [createmultisig](https://bitcoincore.org/en/doc/0.20.0/rpc/util/createmultisig/)                 |        |        |             |             |       |
-| [deriveaddresses](https://bitcoincore.org/en/doc/0.20.0/rpc/util/deriveaddresses/)               |        |        |             |             |       |
+| [deriveaddresses](https://bitcoincore.org/en/doc/0.20.0/rpc/util/deriveaddresses/)               |        |   [x](https://github.com/btcsuite/btcd/pull/1631)     |             |             |       |
 | [estimatesmartfee](https://bitcoincore.org/en/doc/0.20.0/rpc/util/estimatesmartfee/)             |        |   x     |        |             |  |
 | [getdescriptorinfo](https://bitcoincore.org/en/doc/0.20.0/rpc/util/getdescriptorinfo/)           |        |        |      [#1578](https://github.com/btcsuite/btcd/issues/1578)       |             |       |
 | [signmessagewithprivkey](https://bitcoincore.org/en/doc/0.20.0/rpc/util/signmessagewithprivkey/) |        |        |         [#1585](https://github.com/btcsuite/btcd/issues/1585)    |             |       |
@@ -145,8 +145,8 @@ _Note: server is not applicable here since that's in a different repo, I've also
 | [listlockunspent](https://bitcoincore.org/en/doc/0.20.0/rpc/wallet/listlockunspent/)                           | x      |             |       |
 | [listreceivedbyaddress](https://bitcoincore.org/en/doc/0.20.0/rpc/wallet/listreceivedbyaddress/)               | x      |             |       |
 | [listreceivedbylabel](https://bitcoincore.org/en/doc/0.20.0/rpc/wallet/listreceivedbylabel/)                   | x      |             |       |
-| [listsinceblock](https://bitcoincore.org/en/doc/0.20.0/rpc/wallet/listsinceblock/)                             | x      |             |       |
-| [listtransactions](https://bitcoincore.org/en/doc/0.20.0/rpc/wallet/listtransactions/)                         | x      |             |       |
+| [listsinceblock](https://bitcoincore.org/en/doc/0.20.0/rpc/wallet/listsinceblock/)                             | [x](https://github.com/btcsuite/btcd/pull/1451)      |             |       |
+| [listtransactions](https://bitcoincore.org/en/doc/0.20.0/rpc/wallet/listtransactions/)                         | [x](https://github.com/btcsuite/btcd/pull/1626)      |             |       |
 | [listunspent](https://bitcoincore.org/en/doc/0.20.0/rpc/wallet/listunspent/)                                   | x      |             |       |
 | [listwalletdir](https://bitcoincore.org/en/doc/0.20.0/rpc/wallet/listwalletdir/)                               |        |             |       |
 | [listwallets](https://bitcoincore.org/en/doc/0.20.0/rpc/wallet/listwallets/)                                   |        |             |       |
