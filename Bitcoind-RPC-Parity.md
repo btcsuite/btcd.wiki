@@ -11,12 +11,12 @@ X marks a feature is complete.
 |-------------------------------------------------------------------------------|--------|--------|-------------|-------------|-------|
 | [getbestblockhash](https://bitcoincore.org/en/doc/0.20.0/rpc/blockchain/getbestblockhash/)           | x      | x      |             |             |       |
 | [getblock](https://bitcoincore.org/en/doc/0.20.0/rpc/blockchain/getblock/)                           | x      | x      |             |             |       |
-| [getblockchaininfo](https://bitcoincore.org/en/doc/0.20.0/rpc/blockchain/getblockchaininfo/)         | x      | x      |             |             |       |
+| [getblockchaininfo](https://bitcoincore.org/en/doc/0.20.0/rpc/blockchain/getblockchaininfo/)         | x      | x      |             |            #1630 |       |
 | [getblockcount](https://bitcoincore.org/en/doc/0.20.0/rpc/blockchain/getblockcount/)                 | x      | x      |             |             |       |
 | [getblockfilter](https://bitcoincore.org/en/doc/0.20.0/rpc/blockchain/getblockfilter/)               |        |        |             |             |       |
 | [getblockhash](https://bitcoincore.org/en/doc/0.20.0/rpc/blockchain/getblockhash/)                   | x      | x      |             |             |       |
 | [getblockheader](https://bitcoincore.org/en/doc/0.20.0/rpc/blockchain/getblockheader/)               | x      | x      |             |             |       |
-| [getblockstats](https://bitcoincore.org/en/doc/0.20.0/rpc/blockchain/getblockstats/)                 |        |      x  |        |             |       |
+| [getblockstats](https://bitcoincore.org/en/doc/0.20.0/rpc/blockchain/getblockstats/)                 |        |      x  |        |            #1630 |       |
 | [getchaintips](https://bitcoincore.org/en/doc/0.20.0/rpc/blockchain/getchaintips/)                   |        | x      |             |             |       |
 | [getchaintxstats](https://bitcoincore.org/en/doc/0.20.0/rpc/blockchain/getchaintxstats/)             |   x     |        |             |             |       |
 | [getdifficulty](https://bitcoincore.org/en/doc/0.20.0/rpc/blockchain/getdifficulty/)                 | x      | x      |             |             |       |
@@ -161,7 +161,7 @@ _Note: server is not applicable here since that's in a different repo, I've also
 | [settxfee](https://bitcoincore.org/en/doc/0.20.0/rpc/wallet/settxfee/)                                         | x      |             |       |
 | [setwalletflag](https://bitcoincore.org/en/doc/0.20.0/rpc/wallet/setwalletflag/)                               |        |             |       |
 | [signmessage](https://bitcoincore.org/en/doc/0.20.0/rpc/wallet/signmessage/)                                   | x      |             |       |
-| [signrawtransactionwithwallet](https://bitcoincore.org/en/doc/0.20.0/rpc/wallet/signrawtransactionwithwallet/) |        |             |       |
+| [signrawtransactionwithwallet](https://bitcoincore.org/en/doc/0.20.0/rpc/wallet/signrawtransactionwithwallet/) |        |             |   [#1561](https://github.com/btcsuite/btcd/pull/1561)    |
 | [unloadwallet](https://bitcoincore.org/en/doc/0.20.0/rpc/wallet/unloadwallet/)                                 |        |             |       |
 | [walletcreatefundedpsbt](https://bitcoincore.org/en/doc/0.20.0/rpc/wallet/walletcreatefundedpsbt/)             |        |         [#1573](https://github.com/btcsuite/btcd/issues/1573)     |  [#1596](https://github.com/btcsuite/btcd/pull/1596)     |
 | [walletlock](https://bitcoincore.org/en/doc/0.20.0/rpc/wallet/walletlock/)                                     | x      |             |       |
